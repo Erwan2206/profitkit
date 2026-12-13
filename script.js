@@ -1,0 +1,7 @@
+const val=id=>Number(document.getElementById(id).value);const show=(id,msg)=>document.getElementById(id).textContent=msg;const money=n=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'}).format(n);
+function calcMargin(){let r=val('revenue'),c=val('cost');show('marginResult',r>0&&c>=0?`Profit: ${money(r-c)} | Margin: ${((r-c)/r*100).toFixed(2)}%`:'Enter valid revenue and cost.')}
+function calcMarkup(){let c=val('mkCost'),m=val('markup');show('markupResult',c>0?`Selling price: ${money(c*(1+m/100))}`:'Enter a cost greater than zero.')}
+function calcBreak(){let f=val('fixed'),p=val('price'),v=val('variable');show('breakResult',p>v?`Break-even point: ${(f/(p-v)).toFixed(1)} units`:'Price must be higher than variable cost.')}
+function calcHourly(){let i=val('income'),h=val('hours');show('hourlyResult',h>0?`Required hourly rate: ${money(i/h)}`:'Enter billable hours greater than zero.')}
+function calcTax(){let p=val('taxPrice'),t=val('taxRate');show('taxResult',`Tax: ${money(p*t/100)} | Total: ${money(p*(1+t/100))}`)}
+function calcGrowth(){let o=val('oldRevenue'),n=val('newRevenue');show('growthResult',o>0?`Revenue change: ${((n-o)/o*100).toFixed(2)}%`:'Previous revenue must be greater than zero.')}
