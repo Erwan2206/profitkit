@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ProfitKit – Free Business Calculators</title><meta name="description" content="Free, simple business calculators for profit margin, markup, break-even, hourly rates and more.">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><a class="brand" href="index.html">ProfitKit</a><nav><a href="guides.html">Guides</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></header>
+<main><section class="hero"><p class="eyebrow">FREE BUSINESS TOOLS</p><h1>Make smarter business decisions.</h1><p>Simple calculators for freelancers, creators and small businesses. Free to use.</p></section>
+<div class="ad">Advertisement</div>
+<section class="tools">
+<article class="tool"><h2>Profit Margin Calculator</h2><label>Revenue ($)<input id="revenue" type="number" min="0" placeholder="1000"></label><label>Cost ($)<input id="cost" type="number" min="0" placeholder="600"></label><button onclick="calcMargin()">Calculate</button><p class="result" id="marginResult">Your result will appear here.</p></article>
+<article class="tool"><h2>Markup Calculator</h2><label>Cost ($)<input id="mkCost" type="number" min="0" placeholder="50"></label><label>Markup (%)<input id="markup" type="number" min="0" placeholder="40"></label><button onclick="calcMarkup()">Calculate</button><p class="result" id="markupResult">Your result will appear here.</p></article>
+<article class="tool"><h2>Break-even Calculator</h2><label>Fixed costs ($)<input id="fixed" type="number" min="0" placeholder="2000"></label><label>Price per item ($)<input id="price" type="number" min="0" placeholder="30"></label><label>Variable cost per item ($)<input id="variable" type="number" min="0" placeholder="10"></label><button onclick="calcBreak()">Calculate</button><p class="result" id="breakResult">Your result will appear here.</p></article>
+<article class="tool"><h2>Hourly Rate Calculator</h2><label>Desired monthly income ($)<input id="income" type="number" min="0" placeholder="4000"></label><label>Billable hours per month<input id="hours" type="number" min="0" placeholder="80"></label><button onclick="calcHourly()">Calculate</button><p class="result" id="hourlyResult">Your result will appear here.</p></article>
+<article class="tool"><h2>Sales Tax Calculator</h2><label>Price before tax ($)<input id="taxPrice" type="number" min="0" placeholder="100"></label><label>Tax rate (%)<input id="taxRate" type="number" min="0" placeholder="8"></label><button onclick="calcTax()">Calculate</button><p class="result" id="taxResult">Your result will appear here.</p></article>
+<article class="tool"><h2>Revenue Growth Calculator</h2><label>Previous revenue ($)<input id="oldRevenue" type="number" min="0" placeholder="5000"></label><label>Current revenue ($)<input id="newRevenue" type="number" min="0" placeholder="6500"></label><button onclick="calcGrowth()">Calculate</button><p class="result" id="growthResult">Your result will appear here.</p></article>
+</section>
+<div class="ad">Advertisement</div><section><h2>Useful business guides</h2><p>Learn the basics of pricing, profit, cash flow and planning.</p><a class="button secondary" href="guides.html">Read free guides</a></section></main>
+<footer><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="contact.html">Contact</a><p>© 2026 ProfitKit</p></footer>
+<script src="script.js"></script></body></html>
